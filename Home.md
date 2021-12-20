@@ -7,7 +7,9 @@
 `GET http://zotmeal-backend.vercel.app/api?location=<location>?meal=<meal>&date=<date>` Returns the menu for the specified meal and date.  
 > `<meal>` can be 0, 1, or 2 for breakfast, lunch (or brunch), or dinner respectively.  
 > `<date>` is formated MM/DD/YY, except the slashes (/) need to be URL-encoded.  
-> &nbspFor example, January 23rd, 2022 is encoded as `01%2F23%2F2022`
+> &nbspFor example, January 23rd, 2022 is encoded as `01%2F23%2F2022`  
+
+Example request: `GET http://zotmeal-backend.vercel.app/api?location=brandywine?meal=1&date=01%2F23%2F2022`
  
 ## Response format
 The responses are in JSON formatted like the example at [https://zotmeal-backend.vercel.app/example.json](https://zotmeal-backend.vercel.app/example.json).  
