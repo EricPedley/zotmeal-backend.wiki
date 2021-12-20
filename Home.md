@@ -16,6 +16,21 @@ Here's a snippet:
 {
     "refreshTime": 1639808216,
     "restaurant": "Sample",
+    "schedule": {
+        "breakfast": {
+            "start": 900,
+            "end": 1100
+        },
+        "brunch": {
+            "start": 1100,
+            "end": 1630
+        },
+        "dinner": {
+            "start": 1630,
+            "end": 2000
+        }
+    },
+    "currentMeal": "lunch",
     "all": [
         {
             "station": "The Farm Stand / Salad Bar",
