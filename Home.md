@@ -2,7 +2,7 @@
 
 ## Request format
  `GET http://zotmeal-backend.vercel.app/api?location=<location>` Returns the menu for the current day and time at the specified location.  
-> `<location>` can be `anteatery`, `brandywine`, `Anteatery`, `Brandywine`, or `TheAnteatery` 
+> `<location>` can be `anteatery` or `brandywine`
  
 `GET http://zotmeal-backend.vercel.app/api?location=<location>?meal=<meal>&date=<date>` Returns the menu for the specified meal and date.  
 > `<meal>` can be 0, 1, or 2 for breakfast, lunch (or brunch), or dinner respectively.  
