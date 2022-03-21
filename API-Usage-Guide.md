@@ -1,4 +1,3 @@
-# API Usage Guide
 
 ## Request format
  `GET http://zotmeal-backend.vercel.app/api?location=<location>` Returns the menu for the current day and time at the specified location.  
