@@ -9,6 +9,7 @@
 > &nbspFor example, January 23rd, 2022 is encoded as `01%2F23%2F2022`  
 
 Example request: `GET http://zotmeal-backend.vercel.app/api?location=brandywine&meal=1&date=01%2F23%2F2022`
+See the Code Samples page for concrete examples in code.
  
 ## Response format
 The responses are in JSON formatted like the example at [https://zotmeal-backend.vercel.app/example.json](https://zotmeal-backend.vercel.app/example.json).  
