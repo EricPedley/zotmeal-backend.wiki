@@ -7,5 +7,5 @@ Edit with https://app.diagrams.net/ using this file: https://cdn.discordapp.com/
 If you want to use the output to be dark mode as well, I used the [dark reader extension](https://darkreader.org/) with these settings:
 
 
-![image](https://user-images.githubusercontent.com/48658337/186329803-f3f3bd30-161c-450e-bb8e-3e2f11b97425.png)
+![image](https://user-images.githubusercontent.com/48658337/186329856-623e3cd3-13f8-4e42-88e0-a55883fab8eb.png)
 ![image](https://user-images.githubusercontent.com/48658337/186329680-e718160e-385d-4f0a-80ed-fcbb8cabc3ed.png)
