@@ -30,4 +30,4 @@ This is a rough list of the ideas I have for ZotMeal
   - integrated button in menu to sign up 
 - MyFitnessPal API integration
 - Upvote/downvote feature
-
+- Make a PWA version of the app
